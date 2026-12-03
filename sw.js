@@ -1,4 +1,4 @@
-const CACHE_NAME = 'irina-app-v19';
+const CACHE_NAME = 'irina-app-v20';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
